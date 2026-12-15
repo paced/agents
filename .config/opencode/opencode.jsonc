@@ -1,0 +1,26 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"shell": "/bin/zsh",
+	"agents": {
+		"plan": {
+			"disabled": true
+		}
+	},
+	"default_agent": "build",
+	"providers": {},
+	"plugins": [
+		{
+			"package": "./plugins-src/strip-instructions",
+			"options": {
+				"agents": {
+					"build": {
+						"drop": {
+							"tools": ["webfetch", "websearch", "generate_image", "generate_video"]
+						}
+					}
+				}
+			}
+		},
+		"opencode-mobile-notifications"
+	]
+}
