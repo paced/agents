@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 # files and directories to never link
-excludes=(.gitignore AGENTS.md README.md LICENSE renovate.json meta .bin)
+excludes=(.gitignore AGENTS.md README.md LICENSE renovate.json meta .bin .config/shell/software)
 
 # Names that are never dotfiles, pruned wherever they appear.
 prune_names=(.git node_modules out dist build coverage .cache .vite .godot .wrangler)
